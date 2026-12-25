@@ -1,6 +1,4 @@
 # Indicator
-BatteryhubCapslockIndicatorForWinrust
-
 Caps Lock 指示器可在 Windows 11 原生任务栏和 WinRust 任务栏上使用。
 
 在 WinRust 任务栏上，指示器还可以显示 BatteryHub 提供的设备电量。此功能需要另行安装 BatteryHub，已验证 BatteryHub 1.1.2 的默认当前用户安装方式。可右键指示器关闭「显示 BatteryHub 电量」。
